@@ -1,3 +1,2 @@
-Note_1 : NewTimer.mjs is the new file (with pause & resume feature)
+Note : NewTimer.mjs is the new file (with pause, resume and quit features)
 
-Note_2 : Ignore the echo of the key you press while pausing, resuming or quitting the timer. Thanks :) 
