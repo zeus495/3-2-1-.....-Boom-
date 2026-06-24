@@ -1,1 +1,1 @@
-Built a basic countdown timer using js. Will soon add pause and resume features to it
+Note : NewTimer.mjs is the new file (with pause & resume feature)
